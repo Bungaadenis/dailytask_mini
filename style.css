@@ -1,0 +1,198 @@
+/* ==== GLOBAL ==== */
+body {
+    font-family: "Poppins", sans-serif;
+    background: #eaeaea;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.phone {
+    width: 390px;
+    height: 844px;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;   /* ini penting */
+    border: 2px solid #ccc;
+    position: relative;
+    display: flex;
+    flex-direction: column;  /* wajib agar task-wrapper bisa flex:1  */
+}
+
+.centered {
+    text-align: center;
+}
+
+/* ==== SPLASH ==== */
+.splash {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #4A90E2;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.splash .circle {
+    width: 160px;
+    height: 160px;
+    background: white;
+    border-radius: 50%;
+}
+
+.nextBtn {
+    padding: 12px 30px;
+    background: white;
+    color: #4A90E2;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* ==== HOME PAGE ==== */
+.phone {
+    position: relative;
+    overflow: hidden; /* mencegah seluruh layar scroll */
+}
+
+.home-page {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 25px;
+    padding-bottom: 100px;
+    overflow: hidden;  /* WAJIB */
+}
+
+
+/* Header tidak ikut scroll */
+.title {
+    flex-shrink: 0;
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.tabs {
+    flex-shrink: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.tab {
+    padding: 10px 0;
+    border-radius: 10px;
+    background: white;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-weight: 500;
+}
+
+.tab.active {
+    background: #4A90E2;
+    color: white;
+}
+
+/* ==== TASK SCROLL AREA ==== */
+.task-wrapper {
+    flex: 1;
+    overflow-y: auto;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+
+/* ==== TASK ITEM ==== */
+.task-item {
+    padding: 14px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.doneBtn {
+    padding: 6px 12px;
+    border: none;
+    background: #4A90E2;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.deleteBtn {
+    padding: 6px 10px;
+    border: none;
+    background: #ff4d4d;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+/* ==== ADD BUTTON ==== */
+.addBtn {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #4A90E2;
+    color: white;
+    font-size: 34px;
+
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* ==== ADD PAGE ==== */
+.add-page {
+    padding: 25px;
+}
+
+.backBtn {
+    font-size: 26px;
+    text-decoration: none;
+    color: black;
+}
+
+.form-box {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+}
+
+.saveBtn {
+    padding: 12px;
+    background: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Task - DailyTask Mini</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="phone">
+
+    <section class="add-page">
+        <a href="home.html" class="backBtn">←</a>
+        <h2 class="centered">Add Task</h2>
+
+        <div class="form-box">
+            <label>Title</label>
+            <input type="text" id="title">
+
+            <label>Notes (optional)</label>
+            <textarea id="notes"></textarea>
+
+            <label>Deadline</label>
+            <input type="date" id="date">
+
+            <button class="saveBtn" onclick="saveTask()">Save Task</button>
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

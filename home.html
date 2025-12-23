@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - DailyTask Mini</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="phone">
+
+    <section class="home-page" id="homePage">
+
+        <!-- Header tetap -->
+        <div class="home-header">
+            <h2 class="title centered">DailyTask Mini</h2>
+
+            <div class="tabs">
+                <button class="tab active" onclick="filterTasks('all')">All</button>
+                <button class="tab" onclick="filterTasks('today')">Today</button>
+                <button class="tab" onclick="filterTasks('done')">Done</button>
+            </div>
+        </div>
+
+        <!-- Bagian ini SAJA yang scroll -->
+        <div id="taskList" class="task-wrapper"></div>
+
+        <!-- Tombol + tetap, tidak scroll -->
+        <a href="add.html" class="addBtn">+</a>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
